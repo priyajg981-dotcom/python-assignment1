@@ -1,0 +1,123 @@
+# Name:
+# Roll No:
+# Course: BCA
+# Semester: 1st
+# Subject: Problem Solving with Python
+# Assignment: Unit-1 Mini Project
+# Title: Student Profile Console App
+# Date:
+
+# -----------------------------
+# Task 1: Introduction Message
+# -----------------------------
+print("==============================================")
+print(" Welcome to the Student Profile Console App ")
+print(" This tool collects your basic details")
+print(" and shows how Python variables, operators,")
+print(" and strings work in real programs!")
+print("==============================================\n")
+
+
+# -----------------------------
+# Task 2: Inputs & Variables
+# -----------------------------
+full_name = input("Enter your full name: ")
+roll_no = input("Enter your Roll Number: ")
+program = input("Enter your Program (e.g., BCA): ")
+university = input("Enter your University Name: ")
+city = input("Enter your City: ")
+age = int(input("Enter your Age: "))
+hobby = input("Enter your Hobby: ")
+
+print("\n--- Data Collected Successfully ---\n")
+
+
+# -----------------------------
+# Task 3: Operators Demonstration
+# -----------------------------
+print("----- Operator Demonstration -----")
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+# Arithmetic
+print("\nArithmetic Operators:")
+print(f"{num1} + {num2} =", num1 + num2)
+print(f"{num1} - {num2} =", num1 - num2)
+print(f"{num1} * {num2} =", num1 * num2)
+print(f"{num1} / {num2} =", num1 / num2)
+print(f"{num1} % {num2} =", num1 % num2)
+print(f"{num1} ** {num2} =", num1 ** num2)
+print(f"{num1} // {num2} =", num1 // num2)
+
+# Assignment
+a = num1
+print("\nAssignment Operators:")
+a += 2
+print("a += 2 →", a)
+a -= 1
+print("a -= 1 →", a)
+
+# Comparison
+print("\nComparison Operators:")
+print(num1, "==", num2, "→", num1 == num2)
+print(num1, "!=", num2, "→", num1 != num2)
+print(num1, ">", num2, "→", num1 > num2)
+print(num1, "<", num2, "→", num1 < num2)
+
+# Logical
+print("\nLogical Operators:")
+print("num1 > 10 and num2 > 10 →", num1 > 10 and num2 > 10)
+print("num1 > 5 or num2 > 5 →", num1 > 5 or num2 > 5)
+print("not(num1 > num2) →", not(num1 > num2))
+
+# Identity
+print("\nIdentity Operators:")
+print("num1 is num2 →", num1 is num2)
+print("num1 is not num2 →", num1 is not num2)
+
+# Membership
+text = "Python Programming"
+print("\nMembership Operators:")
+print("'P' in text →", 'P' in text)
+print("'z' not in text →", 'z' not in text)
+
+
+# -----------------------------
+# Task 4: String Formatting
+# -----------------------------
+print("\n----- String Formatting & Methods -----\n")
+
+print("String Concatenation: " + "Hello, " + full_name)
+print(f"Using f-string: Welcome {full_name} from {city}!")
+
+print("Escape Characters Example:")
+print("Line1\nLine2\tTabbed\t\"Quotes\"")
+
+print("\nString Methods:")
+print("Uppercase:", full_name.upper())
+print("Lowercase:", full_name.lower())
+print("Title Case:", full_name.title())
+print("Strip spaces:", full_name.strip())
+print("Replace spaces with hyphen:", full_name.replace(" ", "-"))
+print("Count of 'a' in your name:", full_name.count('a'))
+
+
+# -----------------------------
+# Task 5: Final Profile Card
+# -----------------------------
+print("\n==============================================")
+print("             STUDENT PROFILE CARD             ")
+print("==============================================")
+
+print(f"Name            : {full_name}")
+print(f"Roll No         : {roll_no}")
+print(f"Program         : {program}")
+print(f"University      : {university}")
+print(f"City            : {city}")
+print(f"Age             : {age}")
+print(f"Hobby           : {hobby}")
+
+print("==============================================")
+print("      Thank You for Using This Application     ")
+print("==============================================")
